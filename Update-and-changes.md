@@ -1,6 +1,6 @@
 # actualización y cambios
 
-`Como actualizar?`
+## Como actualizar?
 
 Si ya usted tiene instalado termux-desktop-xfce, simplemente haga esto : 
 
@@ -17,10 +17,15 @@ Si accidentalmente borro la carpeta o la borro para liberar espacio, solo vuelva
 - se añadió y activo el servicio tumbler de xfce 
 - se creó mejoras en el reproductor de música, solo ingrese la ruta de la carpeta con sus canciones y listo, de clik en play 
 - se añadieron la instalación de las siguientes apps : 
-xfce4 task manager plugin 
+
+xfce4 task manager plugin
+
 xfce4 clipman plugin 
+
 visor de imágenes ristretto 
+
 Geany-plugins 
+
 
 
 ------------------------------------
