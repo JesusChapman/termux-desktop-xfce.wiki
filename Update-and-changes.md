@@ -1,6 +1,6 @@
 # actualización y cambios
 
-**Como actualizar? **
+`Como actualizar?`
 
 Si ya usted tiene instalado termux-desktop-xfce, simplemente haga esto : 
 
