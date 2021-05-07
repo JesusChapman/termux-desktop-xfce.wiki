@@ -17,7 +17,7 @@ Si accidentalmente borro la carpeta o la borro para liberar espacio, solo vuelva
 
 - Se cambio el tema flat-remix por Arc, si quiere volver a usar flat remix, ejecute :  
 
-install-flat-remix-gtk.sh
+bash ~/.themes/install-flat-remix-gtk.sh
 
 - Se cambio la posición de los paneles
 
