@@ -12,6 +12,18 @@ bash update-desktop.sh
 
 Si accidentalmente borro la carpeta o la borro para liberar espacio, solo vuelva a clonar este repositorio y ejecute el script update-desktop.sh
 
+## versión 3
+- se corrigieron bugs, mejoras en la optimización 
+
+- Se cambio el tema flat-remix por Arc, si quiere volver a usar flat remix, ejecute :  
+
+install-flat-remix-gtk.sh
+
+- Se cambio la posición de los paneles
+
+- Nuevas funciones 
+
+
 ## versión 2
 - se añadió whisker menú plugin 
 - se añadió y activo el servicio tumbler de xfce 
